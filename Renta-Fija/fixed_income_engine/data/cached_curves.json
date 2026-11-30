@@ -1,0 +1,129 @@
+{
+  "ust": {
+    "timestamp": 1795713240.8401842,
+    "date": "2026-11-25",
+    "data": [
+      {
+        "tenor_label": "1M",
+        "tenor": 0.08333333333333333,
+        "yield": 0.042699999999999995
+      },
+      {
+        "tenor_label": "2M",
+        "tenor": 0.16666666666666666,
+        "yield": 0.043
+      },
+      {
+        "tenor_label": "3M",
+        "tenor": 0.25,
+        "yield": 0.0434
+      },
+      {
+        "tenor_label": "4M",
+        "tenor": 0.3333333333333333,
+        "yield": 0.0437
+      },
+      {
+        "tenor_label": "6M",
+        "tenor": 0.5,
+        "yield": 0.0444
+      },
+      {
+        "tenor_label": "1Y",
+        "tenor": 1.0,
+        "yield": 0.045599999999999995
+      },
+      {
+        "tenor_label": "2Y",
+        "tenor": 2.0,
+        "yield": 0.0461
+      },
+      {
+        "tenor_label": "3Y",
+        "tenor": 3.0,
+        "yield": 0.0464
+      },
+      {
+        "tenor_label": "5Y",
+        "tenor": 5.0,
+        "yield": 0.04650000000000001
+      },
+      {
+        "tenor_label": "7Y",
+        "tenor": 7.0,
+        "yield": 0.047400000000000005
+      },
+      {
+        "tenor_label": "10Y",
+        "tenor": 10.0,
+        "yield": 0.048499999999999995
+      },
+      {
+        "tenor_label": "20Y",
+        "tenor": 20.0,
+        "yield": 0.0528
+      },
+      {
+        "tenor_label": "30Y",
+        "tenor": 30.0,
+        "yield": 0.0524
+      }
+    ]
+  },
+  "ecb": {
+    "timestamp": 1795713246.3726306,
+    "date": "2026-11-26 (Cierre)",
+    "data": [
+      {
+        "tenor_label": "3M",
+        "tenor": 0.25,
+        "yield": 0.0315
+      },
+      {
+        "tenor_label": "6M",
+        "tenor": 0.5,
+        "yield": 0.029
+      },
+      {
+        "tenor_label": "1Y",
+        "tenor": 1.0,
+        "yield": 0.026
+      },
+      {
+        "tenor_label": "2Y",
+        "tenor": 2.0,
+        "yield": 0.0232
+      },
+      {
+        "tenor_label": "3Y",
+        "tenor": 3.0,
+        "yield": 0.0224
+      },
+      {
+        "tenor_label": "5Y",
+        "tenor": 5.0,
+        "yield": 0.0229
+      },
+      {
+        "tenor_label": "7Y",
+        "tenor": 7.0,
+        "yield": 0.0238
+      },
+      {
+        "tenor_label": "10Y",
+        "tenor": 10.0,
+        "yield": 0.0252
+      },
+      {
+        "tenor_label": "20Y",
+        "tenor": 20.0,
+        "yield": 0.0275
+      },
+      {
+        "tenor_label": "30Y",
+        "tenor": 30.0,
+        "yield": 0.0268
+      }
+    ]
+  }
+}

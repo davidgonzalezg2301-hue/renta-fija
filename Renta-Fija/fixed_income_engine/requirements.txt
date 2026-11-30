@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+requests
+plotly
+streamlit
+numpy-financial
+openpyxl
